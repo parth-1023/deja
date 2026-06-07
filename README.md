@@ -1,4 +1,15 @@
-# Deja — Run iOS Locally
+# Deja — Actionable Screenshot Organizer
+
+**Deja** is an AI-powered iOS screenshot companion that turns passive, forgotten screenshots into active, organized plans. Leveraging on-device media ingestion, AI-driven visual intelligence, and autonomous web-browsing agents, Deja automatically indexes your screenshots, makes them semantically searchable, and performs real-world research on them—generating ticket links, calendar events, and curated itineraries directly from your images.
+
+### The Problem It Solves
+Screenshots are where modern digital intentions go to die. We snap screenshots of concert posters, restaurant recommendations, travel destinations, or flight bookings, only for them to get buried forever under thousands of photos and memes. 
+
+Traditional photo libraries treat screenshots as static, flat images with no context, making them impossible to search by meaning or act upon. **Deja solves this by unlocking the utility inside your screenshots:** it makes them instantly searchable via natural language and automatically does the manual work—like searching Google, checking ticket availability, or finding directions—on your behalf.
+
+---
+
+## Getting Started: Run iOS Locally
 
 A short guide to building and running the Deja iOS app on your own machine.
 
